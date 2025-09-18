@@ -1,0 +1,2 @@
+# classify_task_simple_demo
+使用Pytorch框架实现ResNet18，并用于cifar10分类任务
